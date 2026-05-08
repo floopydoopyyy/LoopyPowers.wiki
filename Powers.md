@@ -32,7 +32,7 @@ An offensive power based on ranged destruction and high damage.
 
 * Ultimate – Supernova – Charge up for a few seconds, pulling nearby entities and unleash a large, high damage explosion around you.
 
-**### Teleportation**  
+### **Teleportation**  
 A power based on being difficult to hit, while also dealing rapid damage to enemies.
 
 * Passive – Slippy – You have a small chance to dodge any instance of damage.
