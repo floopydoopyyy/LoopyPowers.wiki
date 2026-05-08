@@ -1,4 +1,4 @@
-# **Survival Progression** 
+# **The Basics** 
 This mod adds survival progression via new craftable items and a new ore.  
 There are commands for power allocation in the corresponding section, if you do not like how this progression functions  
 ## **Celestial Ore**  
