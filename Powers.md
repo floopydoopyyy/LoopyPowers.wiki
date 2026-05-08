@@ -17,7 +17,7 @@ These powers can be obtained via survival progression. (See the corresponding se
 
 * Primary – Dash – A simple dash that propels you in the direction you’re looking.
 
-* Secondary – Rush – Explode and gain a huge speed boost briefly.
+* Secondary – Rush – Explode and gain increased speed for a bit.
 
 * Ultimate – Overclock – Gain a huge speed boost, running into blocks breaks them, running into entities does big damage.
 
