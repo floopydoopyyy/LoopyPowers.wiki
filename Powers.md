@@ -7,7 +7,7 @@ Powers has 3 levels:
 * Level 2: Can use passive, primary and secondary.
 * Level 3: Can use all abilities.  
 
-These powers can be obtained via survival progression. (See the corresponding section for more info) and a play can only have one power at a time.
+These powers can be obtained via survival progression. (See the corresponding section for more info) and a player can only have one power at a time.
 
 ## Power Descriptions 
 ### **Speed**  
