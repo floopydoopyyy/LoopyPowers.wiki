@@ -9,7 +9,7 @@ Powers has 3 levels:
 
 These powers can be obtained via survival progression. (See the corresponding section for more info) and a play can only have one power at a time.
 
-## POWER DESCRIPTIONS  
+## Power Descriptions 
 ### **Speed**  
 * A power based on high mobility and damage, all abilities provide movement with some damage utility.
 
