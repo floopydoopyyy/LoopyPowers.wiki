@@ -30,6 +30,7 @@ Crafted with this recipe:
 Grants the powers: Nature, Strength or Healing Factor  
 Crafted with this recipe:  
 
+<img width="497" height="251" alt="lifevestige" src="https://github.com/user-attachments/assets/0f21e3d8-aae7-46b2-8c14-e54355106869" />
 
 ### Motion Vestige  
 Grants the powers: Speed, Flight or Sound  
@@ -53,13 +54,16 @@ Crafted with this recipe:
 Grants the powers: Teleportation, Cosmic or Dimensional  
 Crafted with this recipe:  
 
+<img width="492" height="244" alt="spacevestige" src="https://github.com/user-attachments/assets/278120fd-da38-4533-976f-e0c15ec9a608" />
 
-## Levelling Up Powers  
+## Leveling Up Powers  
 When you first get a power, you will only have your primary and passive, a specific item will need to be crafted for each new level to unlock your other abilities.  
 
 ### Refined Celestial Core  
 Upgrades from Level 1 to 2.  
 Crafted using this recipe:  
+
+<img width="503" height="257" alt="refinedcore" src="https://github.com/user-attachments/assets/7177139f-f6e0-4640-b1cd-51edf83d0e54" />
 
 ### Perfected Celestial Core  
 Upgrades from Level 2 to 3  
