@@ -125,7 +125,7 @@ Fortune is a risk-reward gambling power that can deal huge damage up close but w
 
 * Passive – Growing Odds – Melee hits build up a hidden luck buff that increases the chances for jackpots (random beneficial events) on melee hit or ability use.
 
-* Primary – All In – Trade a chunk of your health with speed and strength.
+* Primary – All In – Trade a chunk of your health for speed and strength.
 
 * Secondary – Raise the Stakes – Mark an enemy, causing you to do increased damage to each other and take less damage from other sources.
 
