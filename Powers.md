@@ -68,7 +68,7 @@ Blood is a power heavily focused on taking 1v1 and dealing high damage with high
 ### **Sound**  
 Sound revolves around tracking and stunning tracked entities using ranged projectiles and heightened senses.
 
-* Passive – Resonance – Nearby entities emit a lingering blue trail for tracking, if they get too loud or close, they are marked and you’re alerted to their location.
+* Passive – Resonance – Nearby entities emit a lingering blue trail for tracking (that only you can see), if they get too loud or close, they are marked and you’re alerted to their location.
 
 * Primary – Doppler – Shoot a piercing projectile that deals damage and stuns and deals extra damage to marked entities.
 
