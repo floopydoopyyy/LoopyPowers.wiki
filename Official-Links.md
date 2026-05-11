@@ -1,0 +1,1 @@
+Find it on Curseforge [here!](https://www.curseforge.com/minecraft/mc-mods/loopy-powers)
