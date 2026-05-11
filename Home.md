@@ -1,3 +1,9 @@
+# Home
+
 Welcome to the LoopyPowers wiki!  
 
 Use the sidebar to navigate to your desired section. :)
+
+## Official Links
+
+Find the mod on Curseforge [here!](https://www.curseforge.com/minecraft/mc-mods/loopy-powers)
