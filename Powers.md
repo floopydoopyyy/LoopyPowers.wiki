@@ -199,6 +199,7 @@ Cosmic is a complex power focused on low damage initially and then activating hi
 ### **Telekinesis**  
 Telekinesis is a power that revolves around moving others, dealing high environmental damage through knockback and movement of others.
 
+**Version 1.0.0+:**
 * Passive – Kinetic Thrust – Your melee hits have enhanced knockback.
 
 * Primary – Yank – Pull any entities in front of you towards you.
@@ -206,6 +207,15 @@ Telekinesis is a power that revolves around moving others, dealing high environm
 * Secondary – Stasis – Grab and float anyone in front of you in the air, you can then choke or throw the entities, dealing damage when colliding with walls.
 
 * Ultimate – Debris Vortex – Enter a state where you can continuously pull in blocks around you and launch them by swinging your fist in a 'shotgun blast'
+
+**Version 1.0.2+:**
+* Passive – Kinetic Thrust – Your melee hits have enhanced knockback.
+
+* Primary – Yank – Pull any entities in front of you towards you.
+
+* Secondary – Stasis – Grab and float anyone in front of you in the air, you can then choke or throw the entities, dealing damage when colliding with walls.
+
+* Ultimate – Debris Vortex – Enter a state where you can continuously pull in blocks around you and block any nearby projectiles. You launch blocks by swinging your fist, which shoots out a burst where you're looking, this can be spammed.
 
 ### **Interdimensional**  
 Interdimensional is a power about separating out groups and taking on fights separately with some defensive utility.
