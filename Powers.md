@@ -202,7 +202,7 @@ Telekinesis is a power that revolves around moving others, dealing high environm
 **Version 1.0.0+:**
 * Passive – Kinetic Thrust – Your melee hits have enhanced knockback.
 
-* Primary – Yank – Pull any entities in front of you towards you.
+* Primary – Yank – Pull any entities in front of you towards you and multiply any fall damage they take from the pull.
 
 * Secondary – Stasis – Grab and float anyone in front of you in the air, you can then choke or throw the entities, dealing damage when colliding with walls.
 
