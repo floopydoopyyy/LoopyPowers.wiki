@@ -11,6 +11,7 @@ These powers can be obtained via survival progression. (See the corresponding se
 
 ## Power Descriptions 
 ### **Speed**  
+**Version 1.0.0+:**
 * A power based on high mobility and damage, all abilities provide movement with some damage utility.
 
 * Passive – Zippy – You have permanent speed and get a burst of speed when on low health.
@@ -18,6 +19,16 @@ These powers can be obtained via survival progression. (See the corresponding se
 * Primary – Dash – A simple dash that propels you in the direction you’re looking.
 
 * Secondary – Rush – Explode and gain increased speed for a bit.
+
+* Ultimate – Overclock – Gain a huge speed boost, running into blocks breaks them, running into entities does big damage.
+
+**Version 1.0.2+:**
+
+* Passive – Zippy – You have permanent speed and get a burst of speed when on low health.
+
+* Primary – Surge (Multiple charges) – Dash forward quickly, doing damage and knockback to collided entities.
+
+* Secondary – Arc Flash – Automatically speed around and attacking all enemies near you.
 
 * Ultimate – Overclock – Gain a huge speed boost, running into blocks breaks them, running into entities does big damage.
 
@@ -46,11 +57,21 @@ A power based on being difficult to hit, while also dealing rapid damage to enem
 ### **Flight**  
 Flight is a utility-based power that provides high movement tools, but at the cost of defensive and offensive utility.
 
+**Version 1.0.0+:**
 * Passive – Wings of Valor – You permanently have a custom elytra wing that you can fly with, but taking damage temporarily stops you from flying.
 
 * Primary – Gust – Gain a speed boost where you are looking and make your flight quicker briefly.
 
 * Secondary – Updraft – Quickly rise into the air and take flight.
+
+* Ultimate – Sonic Boom – Charge up and launch yourself, colliding during this will explode anyone nearby.
+
+**Version 1.0.2+:**
+* Passive – Wings of Valor – You permanently have a custom elytra wing that you can fly with, but taking damage during flight temporarily stops you from flying, the wings can be turned off.
+
+* Primary – Gust (Multiple charges) – Gain a speed boost where you are looking and make your flight quicker briefly.
+
+* Secondary – Wind Burst – Explode upwards and knockback anything nearby, bursting through any blocks in the way.
 
 * Ultimate – Sonic Boom – Charge up and launch yourself, colliding during this will explode anyone nearby.
 
