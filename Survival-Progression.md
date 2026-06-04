@@ -3,6 +3,7 @@ There are commands for power allocation in the corresponding section, if you do 
 ## **Celestial Ore**  
 Celestial ore is an ore of a similar rarity to diamonds, but less likely to spawn exposed in caves and only spawns in small veins. Each ore drops 1-2 Celestial shards, which are important for crafting.  
 This ore is most likely to be found at Y -64 but can be found up to Y 16. 
+You will need a diamond+ pickaxe to be able to mine this ore.
 
 <img width="672" height="378" alt="celestialore" src="https://github.com/user-attachments/assets/28ca2f1a-12db-4ee4-8bf6-bd2c32801f6e" />
 
